@@ -1,0 +1,9 @@
+.work/
+dist/
+*.exe
+*.syso
+*.test
+*.log
+.DS_Store
+*.local/
+node_modules/

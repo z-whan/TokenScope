@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>TokenScope</title>
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/detail.css">
+<script src="/art.js" defer></script>
+<script src="/charts.js" defer></script>
+<script src="/pages.js" defer></script>
+<script src="/quota.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <button class="brand" data-action="nav" data-value="overview" aria-label="TokenScope 返回总览"><img alt="" width="32" height="32" src="/mark.svg"><span>TokenScope</span></button>
+  <nav id="menu" aria-label="主导航"></nav>
+  <div class="right">
+    <button class="live" id="live" data-action="live" role="switch" aria-checked="false"><span>实时更新</span><i></i></button>
+    <button class="iconbtn" data-action="refresh" id="refresh" aria-label="立即刷新" title="立即刷新"></button>
+    <button class="iconbtn" data-action="nav" data-value="settings" aria-label="设置" title="设置" id="settings"></button>
+  </div>
+</div></header>
+<main class="wrap">
+ <div id="alert"></div>
+ <div id="heading"></div>
+ <div id="filterline"></div>
+ <section id="view"><div class="welcome"><img src="/mark.svg" width="44" height="44" alt=""><strong>正在读取本机用量</strong><span>首次启动需要建立索引，之后只扫描新增记录</span></div></section>
+</main>
+<div id="tooltip" role="tooltip" hidden></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>
